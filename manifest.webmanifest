@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "قفزة الأفق | Horizon Jump",
+  "short_name": "Horizon Jump",
+  "description": "لعبة جري وقفز مستقبلية سريعة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#050b16",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
